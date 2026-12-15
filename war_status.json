@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-14T23:32:40.756857 UTC",
+    "last_updated": "2026-12-15T16:58:06.954653 UTC",
     "SuperEarth": {
         "WarNews": [
             {
@@ -76,18 +76,17 @@
         "NewsMessages": null,
         "MajorOrders": [
             {
-                "id32": 1718331013,
-                "startTime": 88959110,
+                "id32": 2806738706,
+                "startTime": 89391860,
                 "progress": [
-                    0,
-                    0,
-                    1
+                    1,
+                    416567
                 ],
-                "expiresIn": 40902,
+                "expiresIn": 497403,
                 "setting": {
                     "type": 4,
                     "overrideTitle": "MAJOR ORDER",
-                    "overrideBrief": "Hold one of two designated planets in order to impede the Automaton Armada\u2019s route to Emeria, or liberate a recently-fallen world in order to save innocent citizens from biomass harvesting.",
+                    "overrideBrief": "Hold Emeria and complete the required number of missions on worlds unlawfully stolen by Automatons in order to destroy the enemy armada and decisively end their biomass harvesting operations.",
                     "taskDescription": "",
                     "tasks": [
                         {
@@ -95,7 +94,7 @@
                             "values": [
                                 1,
                                 1,
-                                111
+                                42
                             ],
                             "valueTypes": [
                                 3,
@@ -104,27 +103,26 @@
                             ]
                         },
                         {
-                            "type": 13,
+                            "type": 7,
                             "values": [
-                                1,
-                                1,
-                                67
+                                3,
+                                0,
+                                9000000,
+                                0,
+                                0,
+                                0,
+                                0,
+                                0,
+                                0
                             ],
                             "valueTypes": [
-                                3,
-                                11,
-                                12
-                            ]
-                        },
-                        {
-                            "type": 11,
-                            "values": [
                                 1,
-                                1,
-                                112
-                            ],
-                            "valueTypes": [
+                                2,
                                 3,
+                                8,
+                                7,
+                                9,
+                                10,
                                 11,
                                 12
                             ]
@@ -134,69 +132,27 @@
                         {
                             "type": 1,
                             "id32": 897894480,
-                            "amount": 45
+                            "amount": 55
                         }
                     ],
                     "reward": {
                         "type": 1,
                         "id32": 897894480,
-                        "amount": 45
+                        "amount": 55
                     },
-                    "flags": 3
+                    "flags": 1
                 }
             }
         ],
         "CampaignPlanets": [
             {
-                "planetIndex": 65,
-                "name": "Borea",
-                "faction": "Automatons",
-                "players": 1270,
-                "health": 685376,
-                "maxHealth": 700000,
-                "percentage": 2.0891428571428463,
-                "defense": true,
-                "biome": {
-                    "slug": "winter",
-                    "description": "Submerged in eternal winter, this world's frosty peaks glimmer in the light of its too-distant star."
-                },
-                "expireDateTime": 1797352089.914
-            },
-            {
-                "planetIndex": 198,
-                "name": "Marfark",
-                "faction": "Automatons",
-                "players": 821,
-                "health": 1292963,
-                "maxHealth": 1300000,
-                "percentage": 0.5413076923076829,
-                "defense": true,
-                "biome": {
-                    "slug": "winter",
-                    "description": "Submerged in eternal winter, this world's frosty peaks glimmer in the light of its too-distant star."
-                },
-                "expireDateTime": 1797348729.914
-            },
-            {
-                "planetIndex": 111,
-                "name": "Duma Tyr",
-                "faction": "Automatons",
-                "players": 25617,
-                "health": 148,
-                "maxHealth": 1000000,
-                "percentage": 99.9852,
-                "defense": false,
-                "biome": null,
-                "expireDateTime": null
-            },
-            {
                 "planetIndex": 140,
                 "name": "Alaraph",
                 "faction": "Illuminates",
-                "players": 301,
-                "health": 615941,
+                "players": 332,
+                "health": 607797,
                 "maxHealth": 1800000,
-                "percentage": 65.78105555555555,
+                "percentage": 66.23349999999999,
                 "defense": false,
                 "biome": {
                     "slug": "swamp",
@@ -205,13 +161,28 @@
                 "expireDateTime": null
             },
             {
+                "planetIndex": 66,
+                "name": "Curia",
+                "faction": "Automatons",
+                "players": 34680,
+                "health": 553422,
+                "maxHealth": 1000000,
+                "percentage": 44.657799999999995,
+                "defense": false,
+                "biome": {
+                    "slug": "moon",
+                    "description": "A rocky, lonely moon with extremely valuable mineral deposits underneath the surface."
+                },
+                "expireDateTime": null
+            },
+            {
                 "planetIndex": 93,
                 "name": "New Stockholm",
                 "faction": "Illuminates",
-                "players": 47,
-                "health": 823333,
+                "players": 73,
+                "health": 821743,
                 "maxHealth": 1000000,
-                "percentage": 17.66669999999999,
+                "percentage": 17.825699999999998,
                 "defense": false,
                 "biome": {
                     "slug": "winter",
@@ -223,14 +194,29 @@
                 "planetIndex": 143,
                 "name": "Asperoth Prime",
                 "faction": "Illuminates",
-                "players": 16,
-                "health": 1641214,
+                "players": 22,
+                "health": 1640671,
                 "maxHealth": 1800000,
-                "percentage": 8.821444444444438,
+                "percentage": 8.851611111111112,
                 "defense": false,
                 "biome": {
                     "slug": "desolate",
                     "description": "Scorching temperatures, high winds, and low precipitation cause a near-constant cycle of fires to sweep this planet, punctuated by short bursts of lush rebirth between infernos."
+                },
+                "expireDateTime": null
+            },
+            {
+                "planetIndex": 67,
+                "name": "Tarsh",
+                "faction": "Automatons",
+                "players": 889,
+                "health": 1208979,
+                "maxHealth": 1300000,
+                "percentage": 7.001615384615377,
+                "defense": false,
+                "biome": {
+                    "slug": "morass",
+                    "description": "Squelching mud, twisting roots; the odor of rot and anarchy. A teeming, endless morass."
                 },
                 "expireDateTime": null
             },
@@ -249,7 +235,7 @@
                 "planetIndex": 113,
                 "name": "Aesir Pass",
                 "faction": "Automatons",
-                "players": 97,
+                "players": 1060,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -264,7 +250,7 @@
                 "planetIndex": 138,
                 "name": "Alairt III",
                 "faction": "Illuminates",
-                "players": 83,
+                "players": 75,
                 "health": 2200000,
                 "maxHealth": 2200000,
                 "percentage": 0,
@@ -279,7 +265,7 @@
                 "planetIndex": 99,
                 "name": "Alderidge Cove",
                 "faction": "Illuminates",
-                "players": 15,
+                "players": 29,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -294,7 +280,7 @@
                 "planetIndex": 114,
                 "name": "Aurora Bay",
                 "faction": "Automatons",
-                "players": 56,
+                "players": 86,
                 "health": 1600000,
                 "maxHealth": 1600000,
                 "percentage": 0,
@@ -309,7 +295,7 @@
                 "planetIndex": 110,
                 "name": "Bekvam III",
                 "faction": "Automatons",
-                "players": 351,
+                "players": 318,
                 "health": 1600000,
                 "maxHealth": 1600000,
                 "percentage": 0,
@@ -321,7 +307,7 @@
                 "planetIndex": 70,
                 "name": "Blistica",
                 "faction": "Automatons",
-                "players": 52,
+                "players": 127,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -336,7 +322,7 @@
                 "planetIndex": 124,
                 "name": "Bore Rock",
                 "faction": "Terminids",
-                "players": 304,
+                "players": 342,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -348,10 +334,25 @@
                 "expireDateTime": null
             },
             {
+                "planetIndex": 65,
+                "name": "Borea",
+                "faction": "Automatons",
+                "players": 3306,
+                "health": 1000000,
+                "maxHealth": 1000000,
+                "percentage": 0,
+                "defense": false,
+                "biome": {
+                    "slug": "winter",
+                    "description": "Submerged in eternal winter, this world's frosty peaks glimmer in the light of its too-distant star."
+                },
+                "expireDateTime": null
+            },
+            {
                 "planetIndex": 269,
                 "name": "Brilliance",
                 "faction": "Super Earth",
-                "players": 12,
+                "players": 8,
                 "health": 2000000,
                 "maxHealth": 2000000,
                 "percentage": 0,
@@ -366,7 +367,7 @@
                 "planetIndex": 156,
                 "name": "Charbal-VII",
                 "faction": "Automatons",
-                "players": 35,
+                "players": 70,
                 "health": 2000000,
                 "maxHealth": 2000000,
                 "percentage": 0,
@@ -381,7 +382,7 @@
                 "planetIndex": 158,
                 "name": "Choepessa IV",
                 "faction": "Automatons",
-                "players": 79,
+                "players": 179,
                 "health": 3200000,
                 "maxHealth": 3200000,
                 "percentage": 0,
@@ -396,7 +397,7 @@
                 "planetIndex": 159,
                 "name": "Choohe",
                 "faction": "Automatons",
-                "players": 143,
+                "players": 382,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -408,25 +409,10 @@
                 "expireDateTime": null
             },
             {
-                "planetIndex": 66,
-                "name": "Curia",
-                "faction": "Automatons",
-                "players": 1346,
-                "health": 1000000,
-                "maxHealth": 1000000,
-                "percentage": 0,
-                "defense": false,
-                "biome": {
-                    "slug": "moon",
-                    "description": "A rocky, lonely moon with extremely valuable mineral deposits underneath the surface."
-                },
-                "expireDateTime": null
-            },
-            {
                 "planetIndex": 261,
                 "name": "Fury",
                 "faction": "Automatons",
-                "players": 44,
+                "players": 49,
                 "health": 2000000,
                 "maxHealth": 2000000,
                 "percentage": 0,
@@ -441,7 +427,7 @@
                 "planetIndex": 92,
                 "name": "Grafmere",
                 "faction": "Illuminates",
-                "players": 156,
+                "players": 284,
                 "health": 2100000,
                 "maxHealth": 2100000,
                 "percentage": 0,
@@ -456,7 +442,7 @@
                 "planetIndex": 181,
                 "name": "Hesoe Prime",
                 "faction": "Illuminates",
-                "players": 13,
+                "players": 11,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -471,7 +457,7 @@
                 "planetIndex": 182,
                 "name": "Heze Bay",
                 "faction": "Illuminates",
-                "players": 53,
+                "players": 130,
                 "health": 1800000,
                 "maxHealth": 1800000,
                 "percentage": 0,
@@ -486,7 +472,7 @@
                 "planetIndex": 262,
                 "name": "K",
                 "faction": "Automatons",
-                "players": 28,
+                "players": 37,
                 "health": 2000000,
                 "maxHealth": 2000000,
                 "percentage": 0,
@@ -501,7 +487,7 @@
                 "planetIndex": 186,
                 "name": "Keid",
                 "faction": "Illuminates",
-                "players": 62,
+                "players": 108,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -516,7 +502,7 @@
                 "planetIndex": 187,
                 "name": "Khandark",
                 "faction": "Illuminates",
-                "players": 3,
+                "players": 2,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -531,7 +517,7 @@
                 "planetIndex": 268,
                 "name": "Luxuriant",
                 "faction": "Terminids",
-                "players": 3210,
+                "players": 5504,
                 "health": 2000000,
                 "maxHealth": 2000000,
                 "percentage": 0,
@@ -543,40 +529,10 @@
                 "expireDateTime": null
             },
             {
-                "planetIndex": 199,
-                "name": "Martale",
-                "faction": "Automatons",
-                "players": 91,
-                "health": 1500000,
-                "maxHealth": 1500000,
-                "percentage": 0,
-                "defense": false,
-                "biome": {
-                    "slug": "tundra",
-                    "description": "A perenially chilly climate has allowed short, colourful shrubs to flourish across this planet's surface."
-                },
-                "expireDateTime": null
-            },
-            {
-                "planetIndex": 200,
-                "name": "Matar Bay",
-                "faction": "Automatons",
-                "players": 352,
-                "health": 1600000,
-                "maxHealth": 1600000,
-                "percentage": 0,
-                "defense": false,
-                "biome": {
-                    "slug": "highlands",
-                    "description": "Rocky outcroppings punctuate fields of tall grass in a planet dominated by misty highland terrain."
-                },
-                "expireDateTime": null
-            },
-            {
                 "planetIndex": 201,
                 "name": "Meissa",
                 "faction": "Automatons",
-                "players": 25,
+                "players": 46,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -591,7 +547,7 @@
                 "planetIndex": 203,
                 "name": "Menkent",
                 "faction": "Automatons",
-                "players": 97,
+                "players": 251,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -606,7 +562,7 @@
                 "planetIndex": 205,
                 "name": "Merga IV",
                 "faction": "Automatons",
-                "players": 11,
+                "players": 35,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -621,7 +577,7 @@
                 "planetIndex": 207,
                 "name": "Mintoria",
                 "faction": "Automatons",
-                "players": 69,
+                "players": 152,
                 "health": 1300000,
                 "maxHealth": 1300000,
                 "percentage": 0,
@@ -651,7 +607,7 @@
                 "planetIndex": 211,
                 "name": "Nivel 43",
                 "faction": "Terminids",
-                "players": 229,
+                "players": 397,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -666,7 +622,7 @@
                 "planetIndex": 259,
                 "name": "Omicron",
                 "faction": "Terminids",
-                "players": 629,
+                "players": 1581,
                 "health": 3000000,
                 "maxHealth": 3000000,
                 "percentage": 0,
@@ -681,7 +637,7 @@
                 "planetIndex": 213,
                 "name": "Overgoe Prime",
                 "faction": "Terminids",
-                "players": 1176,
+                "players": 2087,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -696,7 +652,7 @@
                 "planetIndex": 216,
                 "name": "Peacock",
                 "faction": "Terminids",
-                "players": 258,
+                "players": 329,
                 "health": 1300000,
                 "maxHealth": 1300000,
                 "percentage": 0,
@@ -711,7 +667,7 @@
                 "planetIndex": 224,
                 "name": "RD-4",
                 "faction": "Illuminates",
-                "players": 74,
+                "players": 113,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -726,7 +682,7 @@
                 "planetIndex": 225,
                 "name": "Rogue 5",
                 "faction": "Illuminates",
-                "players": 13,
+                "players": 10,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -741,7 +697,7 @@
                 "planetIndex": 229,
                 "name": "Setia",
                 "faction": "Illuminates",
-                "players": 6,
+                "players": 18,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -756,7 +712,7 @@
                 "planetIndex": 231,
                 "name": "Siemnot",
                 "faction": "Illuminates",
-                "players": 25,
+                "players": 26,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -768,25 +724,10 @@
                 "expireDateTime": null
             },
             {
-                "planetIndex": 67,
-                "name": "Tarsh",
-                "faction": "Automatons",
-                "players": 2208,
-                "health": 1300000,
-                "maxHealth": 1300000,
-                "percentage": 0,
-                "defense": false,
-                "biome": {
-                    "slug": "morass",
-                    "description": "Squelching mud, twisting roots; the odor of rot and anarchy. A teeming, endless morass."
-                },
-                "expireDateTime": null
-            },
-            {
                 "planetIndex": 100,
                 "name": "Trandor",
                 "faction": "Terminids",
-                "players": 451,
+                "players": 861,
                 "health": 1900000,
                 "maxHealth": 1900000,
                 "percentage": 0,
@@ -801,7 +742,7 @@
                 "planetIndex": 242,
                 "name": "Ustotu",
                 "faction": "Automatons",
-                "players": 222,
+                "players": 383,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -816,7 +757,7 @@
                 "planetIndex": 90,
                 "name": "Valmox",
                 "faction": "Illuminates",
-                "players": 36,
+                "players": 106,
                 "health": 1900000,
                 "maxHealth": 1900000,
                 "percentage": 0,
@@ -831,7 +772,7 @@
                 "planetIndex": 246,
                 "name": "Vega Bay",
                 "faction": "Automatons",
-                "players": 73,
+                "players": 219,
                 "health": 1500000,
                 "maxHealth": 1500000,
                 "percentage": 0,
@@ -846,7 +787,7 @@
                 "planetIndex": 249,
                 "name": "X-45",
                 "faction": "Automatons",
-                "players": 23,
+                "players": 12,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -861,7 +802,7 @@
                 "planetIndex": 94,
                 "name": "Oasis",
                 "faction": "Illuminates",
-                "players": 90,
+                "players": 205,
                 "health": 1400000,
                 "maxHealth": 1400000,
                 "percentage": -1.4210854715202004e-14,
@@ -8862,22 +8803,35 @@
                 "type": 0,
                 "tagIds": [],
                 "message": "<i=3>THE 77TH VOLUNTEERS</i>\n\nFreshly cleared of their neural implants, soldiers of the <i=1>77th Mobile Infantry Corps</i> have requested to join the Helldivers on <i=1>DUMA TYR</i>. High Command has approved the request. The Ministry of Truth confirms the 77th's enthusiasm is entirely their own.\n\n<i=1>Heavy SEAF Presence</i> is now active on <i=1>DUMA TYR</i>."
+            },
+            {
+                "id": 4018,
+                "published": 89391147,
+                "type": 0,
+                "tagIds": [],
+                "message": "<i=3>MAJOR ORDER WON</i>\n\nIn a flawless execution of tactical brilliance, Helldivers achieved a double victory, shielding Emeria, saving citizens from bioprocessing, and earning the <i=1>Eagle Napalm Airstrike</i> and <i=1>HOT DOG Stratagems</i> for 48 hours.\n\nThough the enemy's momentum is stalled, surviving Automaton war fleets are regrouping for a final, desperate assault."
+            },
+            {
+                "id": 4019,
+                "published": 89391876,
+                "type": 0,
+                "tagIds": [],
+                "message": "<i=1>NEW MAJOR ORDER</i>\n\nThough Helldiver defenses crippled enemy logistics, surviving <i=1>Automaton</i> war fleets have gathered for a damaged, frantic assault against <i=1>Emeria</i>.\n\nHelldivers are ordered to both <i=1>hold Emeria</i> as an unyielding fortress of Liberty, and to <i=1>complete 9,000,000 Missions</i> on worlds unlawfully stolen by the socialist machine menace, to destroy the enemy armada and decisively end their biomass harvesting operations."
             }
         ],
         "WarAssignments": [
             {
-                "id32": 1718331013,
-                "startTime": 88959110,
+                "id32": 2806738706,
+                "startTime": 89391860,
                 "progress": [
-                    0,
-                    0,
-                    1
+                    1,
+                    417215
                 ],
-                "expiresIn": 40882,
+                "expiresIn": 497373,
                 "setting": {
                     "type": 4,
                     "overrideTitle": "MAJOR ORDER",
-                    "overrideBrief": "Hold one of two designated planets in order to impede the Automaton Armada\u2019s route to Emeria, or liberate a recently-fallen world in order to save innocent citizens from biomass harvesting.",
+                    "overrideBrief": "Hold Emeria and complete the required number of missions on worlds unlawfully stolen by Automatons in order to destroy the enemy armada and decisively end their biomass harvesting operations.",
                     "taskDescription": "",
                     "tasks": [
                         {
@@ -8885,7 +8839,7 @@
                             "values": [
                                 1,
                                 1,
-                                111
+                                42
                             ],
                             "valueTypes": [
                                 3,
@@ -8894,27 +8848,26 @@
                             ]
                         },
                         {
-                            "type": 13,
+                            "type": 7,
                             "values": [
-                                1,
-                                1,
-                                67
+                                3,
+                                0,
+                                9000000,
+                                0,
+                                0,
+                                0,
+                                0,
+                                0,
+                                0
                             ],
                             "valueTypes": [
-                                3,
-                                11,
-                                12
-                            ]
-                        },
-                        {
-                            "type": 11,
-                            "values": [
                                 1,
-                                1,
-                                112
-                            ],
-                            "valueTypes": [
+                                2,
                                 3,
+                                8,
+                                7,
+                                9,
+                                10,
                                 11,
                                 12
                             ]
@@ -8924,15 +8877,15 @@
                         {
                             "type": 1,
                             "id32": 897894480,
-                            "amount": 45
+                            "amount": 55
                         }
                     ],
                     "reward": {
                         "type": 1,
                         "id32": 897894480,
-                        "amount": 45
+                        "amount": 55
                     },
-                    "flags": 3
+                    "flags": 1
                 }
             }
         ]
