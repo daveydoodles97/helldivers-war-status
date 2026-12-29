@@ -1,29 +1,92 @@
 {
-    "last_updated": "2026-12-29T11:45:26.870658 UTC",
+    "last_updated": "2026-12-29T19:11:11.097293 UTC",
     "SuperEarth": {
         "WarNews": [
             {
-                "id": 4034,
-                "published": 90503073,
+                "id": 2797,
+                "published": 2414563,
                 "type": 0,
                 "tagIds": [],
-                "message": "<i=3>A NEW YEAR\u2019S STORY</i>\n\nAfter learning from a Ministry of Unity bulletin that high sick-day usage is a primary indicator of dissidence, Citizen Miller resolved to take zero sick days this year.\n\nDespite contracting a virulent colonial lung blight in early January, Miller bravely reported for 16-hour munitions shifts\u2014expiring on the assembly line as an example of patriotic wellness for all."
+                "message": "Terminid spores have engulfed Heeth and Angel's Venture, spawning hordes of Terminids that overwhelmed our colonial militias. Clearly, the bug hive instinct oriented their mindless expansion towards dishonoring the memory of those who fought to free these planets.\n\nYour fellow Helldivers paid for these lands with their lives. We cannot lose them now. Hold the planets until SEAF reinforcements arrive."
+            },
+            {
+                "id": 2798,
+                "published": 2499000,
+                "type": 0,
+                "tagIds": [],
+                "message": "The Advanced Liberation Tools Research Agency (ALTRA) has tested successful prototypes of a new combat asset. Helldivers are advised to review proper mechanical operation procedures in preparation for the incoming asset."
+            },
+            {
+                "id": 2799,
+                "published": 2507100,
+                "type": 0,
+                "tagIds": [],
+                "message": "NEW MAJOR ORDER\nTien Kwan is home to the sole arsenal of new Exosuit technology. It is only a matter of time before the Automatons discover the arsenal and steal it for themselves. Liberate Tien Kwan, before it's too late."
+            },
+            {
+                "id": 2800,
+                "published": 2531100,
+                "type": 0,
+                "tagIds": [],
+                "message": "AUTOMATON COUNTERATTACK\nIntercepted messages indicate bot plans for a significant push. Increased resistance on Automaton planets is anticipated."
+            },
+            {
+                "id": 2801,
+                "published": 2598240,
+                "type": 0,
+                "tagIds": [],
+                "message": "Well done, Helldivers. Tien Kwan has been returned to the care of Managed Democracy. The Morgunson Arsenal, and its stockpile of freshly-produced Exosuits, were recovered intact.\n\nThe EXO-45 PATRIOT EXOSUIT is now available for requisition."
+            },
+            {
+                "id": 2802,
+                "published": 2705219,
+                "type": 0,
+                "tagIds": [],
+                "message": "Upon each Barrier Planet now stands a network of massive, Termicide-dispensing towers: the Terminid Control System. Once activated, the TCS will exterminate every Terminid on that planet, and inoculate it against all future infestations. \n\nHowever, surges in Terminid activity have forced the SEAF Engineers to evacuate. Now, only the Helldivers can ensure the safety of our citizens.\n\nThe Terminid Control System must be activated\u2014at any cost."
+            },
+            {
+                "id": 2803,
+                "published": 2705235,
+                "type": 0,
+                "tagIds": [],
+                "message": "NEW MAJOR ORDER\nActivate Terminid Control System"
+            },
+            {
+                "id": 2804,
+                "published": 2822793,
+                "type": 0,
+                "tagIds": [],
+                "message": "FENRIR III SECURED\nThe Terminid Control System is now fully activated on Fenrir III."
+            },
+            {
+                "id": 2805,
+                "published": 2899259,
+                "type": 0,
+                "tagIds": [],
+                "message": "TURING SECURED\nThe Terminid Control System is now fully activated on Turing."
+            },
+            {
+                "id": 2806,
+                "published": 2899330,
+                "type": 0,
+                "tagIds": [],
+                "message": "The TCS has been fully activated on half of the Barrier Planets."
             }
         ],
         "NewsMessages": null,
         "MajorOrders": [
             {
-                "id32": 3805499761,
-                "startTime": 90368480,
+                "id32": 3487111600,
+                "startTime": 90630040,
                 "progress": [
                     0,
-                    1252525
+                    0
                 ],
-                "expiresIn": 110536,
+                "expiresIn": 518172,
                 "setting": {
                     "type": 4,
                     "overrideTitle": "MAJOR ORDER",
-                    "overrideBrief": "Complete Missions on the designated planet in order to sabotage Automaton Armada logistics and immediately reduce Buzzard cooldowns, and liberate the specified planet to destroy enemy Mega Factories.",
+                    "overrideBrief": "Liberate one of the designated planets in order to procure critical payload reserves and enable fleetwide Buzzard Bomber deployment. The planet secured will determine which specialized payload is manufactured.",
                     "taskDescription": "",
                     "tasks": [
                         {
@@ -31,7 +94,7 @@
                             "values": [
                                 1,
                                 1,
-                                156
+                                245
                             ],
                             "valueTypes": [
                                 3,
@@ -40,26 +103,14 @@
                             ]
                         },
                         {
-                            "type": 7,
+                            "type": 11,
                             "values": [
-                                3,
-                                0,
-                                1252525,
-                                0,
-                                0,
-                                0,
-                                0,
                                 1,
-                                157
+                                1,
+                                200
                             ],
                             "valueTypes": [
-                                1,
-                                2,
                                 3,
-                                8,
-                                7,
-                                9,
-                                10,
                                 11,
                                 12
                             ]
@@ -69,15 +120,15 @@
                         {
                             "type": 1,
                             "id32": 897894480,
-                            "amount": 45
+                            "amount": 55
                         }
                     ],
                     "reward": {
                         "type": 1,
                         "id32": 897894480,
-                        "amount": 45
+                        "amount": 55
                     },
-                    "flags": 0
+                    "flags": 2
                 }
             }
         ],
@@ -86,55 +137,40 @@
                 "planetIndex": 219,
                 "name": "Polaris Prime",
                 "faction": "Terminids",
-                "players": 3660,
-                "health": 420986,
+                "players": 6238,
+                "health": 360262,
                 "maxHealth": 650000,
-                "percentage": 35.23292307692307,
+                "percentage": 44.57507692307692,
                 "defense": true,
                 "biome": {
                     "slug": "desert",
                     "description": "A desert planet prone to unpredictable and dangerous,sand twisters."
                 },
-                "expireDateTime": 1798587186.054
+                "expireDateTime": 1798587170.403
             },
             {
                 "planetIndex": 184,
                 "name": "Hydrobius",
                 "faction": "Illuminates",
-                "players": 423,
-                "health": 381661,
+                "players": 1075,
+                "health": 376315,
                 "maxHealth": 400000,
-                "percentage": 4.58475,
+                "percentage": 5.921250000000001,
                 "defense": true,
                 "biome": {
                     "slug": "desert",
                     "description": "A desert planet prone to unpredictable and dangerous,sand twisters."
                 },
-                "expireDateTime": 1798618776.054
-            },
-            {
-                "planetIndex": 156,
-                "name": "Charbal-VII",
-                "faction": "Automatons",
-                "players": 19482,
-                "health": 273115,
-                "maxHealth": 2000000,
-                "percentage": 86.34425,
-                "defense": false,
-                "biome": {
-                    "slug": "toxic",
-                    "description": "Dense, toxic fumes from deep within the planet's crust seep out of cracks in the earth and coat the ground in a sickly haze."
-                },
-                "expireDateTime": null
+                "expireDateTime": 1798618760.403
             },
             {
                 "planetIndex": 140,
                 "name": "Alaraph",
                 "faction": "Illuminates",
-                "players": 105,
-                "health": 450725,
+                "players": 397,
+                "health": 448664,
                 "maxHealth": 1800000,
-                "percentage": 74.95972222222223,
+                "percentage": 75.07422222222222,
                 "defense": false,
                 "biome": {
                     "slug": "swamp",
@@ -146,10 +182,10 @@
                 "planetIndex": 93,
                 "name": "New Stockholm",
                 "faction": "Illuminates",
-                "players": 17,
-                "health": 780055,
+                "players": 62,
+                "health": 779707,
                 "maxHealth": 1000000,
-                "percentage": 21.994500000000002,
+                "percentage": 22.029299999999992,
                 "defense": false,
                 "biome": {
                     "slug": "winter",
@@ -161,14 +197,29 @@
                 "planetIndex": 143,
                 "name": "Asperoth Prime",
                 "faction": "Illuminates",
-                "players": 0,
-                "health": 1629555,
+                "players": 15,
+                "health": 1629470,
                 "maxHealth": 1800000,
-                "percentage": 9.469166666666666,
+                "percentage": 9.47388888888888,
                 "defense": false,
                 "biome": {
                     "slug": "desolate",
                     "description": "Scorching temperatures, high winds, and low precipitation cause a near-constant cycle of fires to sweep this planet, punctuated by short bursts of lush rebirth between infernos."
+                },
+                "expireDateTime": null
+            },
+            {
+                "planetIndex": 72,
+                "name": "Julheim",
+                "faction": "Automatons",
+                "players": 1452,
+                "health": 1596654,
+                "maxHealth": 1600000,
+                "percentage": 0.20912500000000023,
+                "defense": false,
+                "biome": {
+                    "slug": "winter",
+                    "description": "Submerged in eternal winter, this world's frosty peaks glimmer in the light of its too-distant star."
                 },
                 "expireDateTime": null
             },
@@ -187,7 +238,7 @@
                 "planetIndex": 113,
                 "name": "Aesir Pass",
                 "faction": "Automatons",
-                "players": 55,
+                "players": 191,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -202,7 +253,7 @@
                 "planetIndex": 138,
                 "name": "Alairt III",
                 "faction": "Illuminates",
-                "players": 64,
+                "players": 111,
                 "health": 2200000,
                 "maxHealth": 2200000,
                 "percentage": 0,
@@ -217,7 +268,7 @@
                 "planetIndex": 141,
                 "name": "Alathfar XI",
                 "faction": "Illuminates",
-                "players": 84,
+                "players": 100,
                 "health": 2200000,
                 "maxHealth": 2200000,
                 "percentage": 0,
@@ -232,7 +283,7 @@
                 "planetIndex": 114,
                 "name": "Aurora Bay",
                 "faction": "Automatons",
-                "players": 22,
+                "players": 95,
                 "health": 1600000,
                 "maxHealth": 1600000,
                 "percentage": 0,
@@ -247,7 +298,7 @@
                 "planetIndex": 70,
                 "name": "Blistica",
                 "faction": "Automatons",
-                "players": 24,
+                "players": 59,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -262,7 +313,7 @@
                 "planetIndex": 124,
                 "name": "Bore Rock",
                 "faction": "Terminids",
-                "players": 160,
+                "players": 201,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -277,7 +328,7 @@
                 "planetIndex": 269,
                 "name": "Brilliance",
                 "faction": "Super Earth",
-                "players": 6,
+                "players": 8,
                 "health": 2000000,
                 "maxHealth": 2000000,
                 "percentage": 0,
@@ -292,7 +343,7 @@
                 "planetIndex": 157,
                 "name": "Charon Prime",
                 "faction": "Automatons",
-                "players": 922,
+                "players": 8900,
                 "health": 2000000,
                 "maxHealth": 2000000,
                 "percentage": 0,
@@ -307,7 +358,7 @@
                 "planetIndex": 158,
                 "name": "Choepessa IV",
                 "faction": "Automatons",
-                "players": 119,
+                "players": 301,
                 "health": 3200000,
                 "maxHealth": 3200000,
                 "percentage": 0,
@@ -322,7 +373,7 @@
                 "planetIndex": 159,
                 "name": "Choohe",
                 "faction": "Automatons",
-                "players": 131,
+                "players": 282,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -337,7 +388,7 @@
                 "planetIndex": 261,
                 "name": "Fury",
                 "faction": "Automatons",
-                "players": 69,
+                "players": 186,
                 "health": 2000000,
                 "maxHealth": 2000000,
                 "percentage": 0,
@@ -352,7 +403,7 @@
                 "planetIndex": 173,
                 "name": "Gatria",
                 "faction": "Terminids",
-                "players": 932,
+                "players": 1327,
                 "health": 1500000,
                 "maxHealth": 1500000,
                 "percentage": 0,
@@ -367,7 +418,7 @@
                 "planetIndex": 92,
                 "name": "Grafmere",
                 "faction": "Illuminates",
-                "players": 51,
+                "players": 126,
                 "health": 2100000,
                 "maxHealth": 2100000,
                 "percentage": 0,
@@ -382,7 +433,7 @@
                 "planetIndex": 79,
                 "name": "Heeth",
                 "faction": "Terminids",
-                "players": 1852,
+                "players": 2183,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -397,7 +448,7 @@
                 "planetIndex": 181,
                 "name": "Hesoe Prime",
                 "faction": "Illuminates",
-                "players": 6,
+                "players": 16,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -412,7 +463,7 @@
                 "planetIndex": 182,
                 "name": "Heze Bay",
                 "faction": "Illuminates",
-                "players": 20,
+                "players": 55,
                 "health": 1800000,
                 "maxHealth": 1800000,
                 "percentage": 0,
@@ -424,25 +475,10 @@
                 "expireDateTime": null
             },
             {
-                "planetIndex": 72,
-                "name": "Julheim",
-                "faction": "Automatons",
-                "players": 470,
-                "health": 1600000,
-                "maxHealth": 1600000,
-                "percentage": 0,
-                "defense": false,
-                "biome": {
-                    "slug": "winter",
-                    "description": "Submerged in eternal winter, this world's frosty peaks glimmer in the light of its too-distant star."
-                },
-                "expireDateTime": null
-            },
-            {
                 "planetIndex": 262,
                 "name": "K",
                 "faction": "Automatons",
-                "players": 8,
+                "players": 51,
                 "health": 2000000,
                 "maxHealth": 2000000,
                 "percentage": 0,
@@ -457,7 +493,7 @@
                 "planetIndex": 187,
                 "name": "Khandark",
                 "faction": "Illuminates",
-                "players": 4,
+                "players": 19,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -472,7 +508,7 @@
                 "planetIndex": 198,
                 "name": "Marfark",
                 "faction": "Automatons",
-                "players": 168,
+                "players": 793,
                 "health": 2600000,
                 "maxHealth": 2600000,
                 "percentage": 0,
@@ -487,7 +523,7 @@
                 "planetIndex": 203,
                 "name": "Menkent",
                 "faction": "Automatons",
-                "players": 64,
+                "players": 119,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -502,7 +538,7 @@
                 "planetIndex": 205,
                 "name": "Merga IV",
                 "faction": "Automatons",
-                "players": 24,
+                "players": 87,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -517,7 +553,7 @@
                 "planetIndex": 207,
                 "name": "Mintoria",
                 "faction": "Automatons",
-                "players": 29,
+                "players": 125,
                 "health": 1300000,
                 "maxHealth": 1300000,
                 "percentage": 0,
@@ -532,7 +568,7 @@
                 "planetIndex": 89,
                 "name": "Mog",
                 "faction": "Illuminates",
-                "players": 23,
+                "players": 74,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -547,7 +583,7 @@
                 "planetIndex": 266,
                 "name": "Mox",
                 "faction": "Terminids",
-                "players": 3,
+                "players": 0,
                 "health": 2000000,
                 "maxHealth": 2000000,
                 "percentage": 0,
@@ -562,7 +598,7 @@
                 "planetIndex": 211,
                 "name": "Nivel 43",
                 "faction": "Terminids",
-                "players": 189,
+                "players": 278,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -577,7 +613,7 @@
                 "planetIndex": 259,
                 "name": "Omicron",
                 "faction": "Terminids",
-                "players": 519,
+                "players": 871,
                 "health": 3000000,
                 "maxHealth": 3000000,
                 "percentage": 0,
@@ -592,7 +628,7 @@
                 "planetIndex": 215,
                 "name": "Partion",
                 "faction": "Terminids",
-                "players": 324,
+                "players": 668,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -607,7 +643,7 @@
                 "planetIndex": 218,
                 "name": "Pherkad Secundus",
                 "faction": "Terminids",
-                "players": 372,
+                "players": 591,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -622,7 +658,7 @@
                 "planetIndex": 224,
                 "name": "RD-4",
                 "faction": "Illuminates",
-                "players": 40,
+                "players": 80,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -637,7 +673,7 @@
                 "planetIndex": 225,
                 "name": "Rogue 5",
                 "faction": "Illuminates",
-                "players": 2,
+                "players": 8,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -652,7 +688,7 @@
                 "planetIndex": 229,
                 "name": "Setia",
                 "faction": "Illuminates",
-                "players": 20,
+                "players": 33,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -667,7 +703,7 @@
                 "planetIndex": 231,
                 "name": "Siemnot",
                 "faction": "Illuminates",
-                "players": 9,
+                "players": 21,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -682,7 +718,7 @@
                 "planetIndex": 242,
                 "name": "Ustotu",
                 "faction": "Automatons",
-                "players": 136,
+                "players": 452,
                 "health": 1000000,
                 "maxHealth": 1000000,
                 "percentage": 0,
@@ -697,7 +733,7 @@
                 "planetIndex": 90,
                 "name": "Valmox",
                 "faction": "Illuminates",
-                "players": 47,
+                "players": 103,
                 "health": 1900000,
                 "maxHealth": 1900000,
                 "percentage": 0,
@@ -712,7 +748,7 @@
                 "planetIndex": 246,
                 "name": "Vega Bay",
                 "faction": "Automatons",
-                "players": 110,
+                "players": 377,
                 "health": 1500000,
                 "maxHealth": 1500000,
                 "percentage": 0,
@@ -727,7 +763,7 @@
                 "planetIndex": 185,
                 "name": "Karlia",
                 "faction": "Illuminates",
-                "players": 18,
+                "players": 62,
                 "health": 1400000,
                 "maxHealth": 1400000,
                 "percentage": -1.4210854715202004e-14,
@@ -742,7 +778,7 @@
                 "planetIndex": 94,
                 "name": "Oasis",
                 "faction": "Illuminates",
-                "players": 29,
+                "players": 53,
                 "health": 1400000,
                 "maxHealth": 1400000,
                 "percentage": -1.4210854715202004e-14,
@@ -8855,21 +8891,42 @@
                 "type": 0,
                 "tagIds": [],
                 "message": "<i=3>A NEW YEAR\u2019S STORY</i>\n\nAfter learning from a Ministry of Unity bulletin that high sick-day usage is a primary indicator of dissidence, Citizen Miller resolved to take zero sick days this year.\n\nDespite contracting a virulent colonial lung blight in early January, Miller bravely reported for 16-hour munitions shifts\u2014expiring on the assembly line as an example of patriotic wellness for all."
+            },
+            {
+                "id": 4035,
+                "published": 90615200,
+                "type": 0,
+                "tagIds": [],
+                "message": "<i=3>A NEW YEAR\u2019S STORY</i>\n\nWhen Citizen Garrett overheard his roommate practicing \"neuralese\"\u2014a synthetic machine-tongue associated with Automaton collectives\u2014he did not hesitate to fulfill his New Year\u2019s resolution of heightened vigilance.\n\nFollowing his prompt report to the Ministry of Unity, Garrett was commended for civic purity and awarded his roommate\u2019s rationed living quarters."
+            },
+            {
+                "id": 4036,
+                "published": 90629192,
+                "type": 0,
+                "tagIds": [],
+                "message": "<i=3>MAJOR ORDER WON</i>\n\nThrough coordinated surgical strikes, the Helldivers successfully severed Automaton Armada logistics across <i=1>CHARON PRIME</i>, and made maximum use of the reduced cooldowns for the <i=1>Buzzard Bomber</i> to eradicate the enemy\u2019s <i=1>Mega Factories</i> on <i=1>CHARBAL-VII</i>.\n\nWith the Armada\u2019s logistics shattered and their critical socialist manufacturing hubs thrown into disarray, preparations to deploy specialized peacekeeping Napalm and Nuke payloads have commenced."
+            },
+            {
+                "id": 4037,
+                "published": 90630048,
+                "type": 0,
+                "tagIds": [],
+                "message": "<i=3>NEW MAJOR ORDER</i> \n\nWith Super Earth controlling sector fleet production, full rollout of the <i=1>Buzzard Bomber</i> nears completion. \n\nHelldivers are ordered to <i=1>liberate MATAR BAY or WASAT</i> to secure critical payload reserves: <i=1>MATAR BAY</i> holds vital <i=1>Napalm</i> materials, while <i=1>WASAT</i> possesses enriched Uranium for <i=1>Mini-Nuke</i> munitions. <i=1>Whichever stronghold is secured will determine the specialized Buzzard payload manufactured for the fleet</i>."
             }
         ],
         "WarAssignments": [
             {
-                "id32": 3805499761,
-                "startTime": 90368480,
+                "id32": 3487111600,
+                "startTime": 90630040,
                 "progress": [
                     0,
-                    1252525
+                    0
                 ],
-                "expiresIn": 110546,
+                "expiresIn": 518152,
                 "setting": {
                     "type": 4,
                     "overrideTitle": "MAJOR ORDER",
-                    "overrideBrief": "Complete Missions on the designated planet in order to sabotage Automaton Armada logistics and immediately reduce Buzzard cooldowns, and liberate the specified planet to destroy enemy Mega Factories.",
+                    "overrideBrief": "Liberate one of the designated planets in order to procure critical payload reserves and enable fleetwide Buzzard Bomber deployment. The planet secured will determine which specialized payload is manufactured.",
                     "taskDescription": "",
                     "tasks": [
                         {
@@ -8877,7 +8934,7 @@
                             "values": [
                                 1,
                                 1,
-                                156
+                                245
                             ],
                             "valueTypes": [
                                 3,
@@ -8886,26 +8943,14 @@
                             ]
                         },
                         {
-                            "type": 7,
+                            "type": 11,
                             "values": [
-                                3,
-                                0,
-                                1252525,
-                                0,
-                                0,
-                                0,
-                                0,
                                 1,
-                                157
+                                1,
+                                200
                             ],
                             "valueTypes": [
-                                1,
-                                2,
                                 3,
-                                8,
-                                7,
-                                9,
-                                10,
                                 11,
                                 12
                             ]
@@ -8915,15 +8960,15 @@
                         {
                             "type": 1,
                             "id32": 897894480,
-                            "amount": 45
+                            "amount": 55
                         }
                     ],
                     "reward": {
                         "type": 1,
                         "id32": 897894480,
-                        "amount": 45
+                        "amount": 55
                     },
-                    "flags": 0
+                    "flags": 2
                 }
             }
         ]
